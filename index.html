@@ -7,10 +7,60 @@
     <title>Calculator</title>
     <link rel="shortcut icon" href="./public/favicon.png" type="image/png" size="32x32">
     <link rel="apple-touch-icon" href="./public/favicon.png">
-    <link rel="preload" href="./src/fonts/league-spartan-v15-latin-700.woff2" as="font" type="font/woff2">
+    <link rel="preload" href="./src/fonts/league-spartan-v15-latin-700.woff2" as="font" type="font/woff2"
+        crossorigin="anonymous">
     <link rel="stylesheet" href="./src/styles/style.css">
+</head>
 
 <body>
+    <main class="calc__box" aria-label="Calculator">
+        <section class="calc__heading" aria-labelledby="calcName">
+            <h1 class="calc__name" id="calcName">calc</h1>
+            <fieldset class="calc__theme">
+                <legend class="calc__theme-label">theme</legend>
+                <input type="radio" name="theme" id="firstTheme" value="1">
+                <label for="firstTheme">1</label>
+                <input type="radio" name="theme" id="secondTheme" value="2">
+                <label for="secondTheme">2</label>
+                <input type="radio" name="theme" id="thirdTheme" value="3">
+                <label for="thirdTheme">3</label>
+            </fieldset>
+        </section>
+
+        <output class="calc__display" id="display" aria-live="polite" aria-atomic="true" aria-label="Result">0</output>
+
+        <section class="calc__grid">
+            <div class="calc__row">
+                <button data-action="7" class="calc__btn calc__btn--digit">7</button>
+                <button data-action="8" class="calc__btn calc__btn--digit">8</button>
+                <button data-action="9" class="calc__btn calc__btn--digit">9</button>
+                <button data-action="delete" class="calc__btn calc__btn--function">DEL</button>
+            </div>
+            <div class="calc__row">
+                <button data-action="4" class="calc__btn calc__btn--digit">4</button>
+                <button data-action="5" class="calc__btn calc__btn--digit">5</button>
+                <button data-action="6" class="calc__btn calc__btn--digit">6</button>
+                <button data-action="add" class="calc__btn calc__btn--operator">+</button>
+            </div>
+            <div class="calc__row">
+                <button data-action="1" class="calc__btn calc__btn--digit">1</button>
+                <button data-action="2" class="calc__btn calc__btn--digit">2</button>
+                <button data-action="3" class="calc__btn calc__btn--digit">3</button>
+                <button data-action="subtract" class="calc__btn calc__btn--operator">-</button>
+            </div>
+            <div class="calc__row">
+                <button data-action="." class="calc__btn calc__btn--operator">.</button>
+                <button data-action="0" class="calc__btn calc__btn--digit">0</button>
+                <button data-action="divide" class="calc__btn calc__btn--operator">/</button>
+                <button data-action="multiply" class="calc__btn calc__btn--operator">x</button>
+            </div>
+            <div class="calc__row">
+                <button data-action="reset" class="calc__btn calc__btn--function">RESET</button>
+                <button data-action="calculate" class="calc__btn calc__btn--operator calc__btn--equals">=</button>
+            </div>
+        </section>
+    </main>
+
     <script type="module" src="./src/scripts/app.js"></script>
 </body>
 
