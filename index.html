@@ -16,18 +16,34 @@
     <main class="calc__box" aria-label="Calculator">
         <section class="calc__heading" aria-labelledby="calcName">
             <h1 class="calc__name" id="calcName">calc</h1>
-            <fieldset class="calc__theme">
-                <legend class="calc__theme-label">theme</legend>
-                <input type="radio" name="theme" id="dark" value="1">
-                <label for="dark">1</label>
-                <input type="radio" name="theme" id="light" value="2">
-                <label for="light">2</label>
-                <input type="radio" name="theme" id="pale" value="3">
-                <label for="pale">3</label>
-            </fieldset>
+
+            <figure class="calc__theme">
+                <figcaption class="calc__theme-label">theme</figcaption>
+
+                <div class="calc__theme-switch">
+                    <div class="calc__theme-no">
+                        <label for="dark">1</label>
+                        <label for="light">2</label>
+                        <label for="pale">3</label>
+                    </div>
+
+                    <div class="calc__theme-btns">
+                        <input class="calc__theme-btn-1" type="radio" name="theme" id="dark" value="1" checked>
+                        <label tabindex="1" class="calc__theme-btn-label-1" for="dark"></label>
+
+                        <input class="calc__theme-btn-2" type="radio" name="theme" id="light" value="2">
+                        <label tabindex="2" class="calc__theme-btn-label-2" for="light"></label>
+
+                        <input class="calc__theme-btn-3" type="radio" name="theme" id="pale" value="3">
+                        <label tabindex="3" class="calc__theme-btn-label-3" for="pale"></label>
+                    </div>
+                </div>
+            </figure>
+
         </section>
 
-        <output class="calc__display" id="display" aria-live="polite" aria-atomic="true" aria-label="Result">0</output>
+        <output class="calc__display" id="display" aria-live="polite" aria-atomic="true" aria-label="Result"
+            tabindex="0" role="status">0</output>
 
         <section class="calc__grid">
             <div class="calc__row">
@@ -55,8 +71,8 @@
                 <button data-action="multiply" class="calc__btn calc__btn--operator">x</button>
             </div>
             <div class="calc__row">
-                <button data-action="reset" class="calc__btn calc__btn--function">RESET</button>
-                <button data-action="calculate" class="calc__btn calc__btn--operator calc__btn--equals">=</button>
+                <button data-action="reset" class="calc__btn calc__btn--function calc__btn--reset">RESET</button>
+                <button data-action="calculate" class="calc__btn calc__btn--operator calc__btn--equals ">=</button>
             </div>
         </section>
     </main>

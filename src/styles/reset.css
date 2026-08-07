@@ -43,6 +43,16 @@ h6 {
   margin: 0;
 }
 
+figure,
+figcaption {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+
 button,
 input[type="button"],
 input[type="submit"],
@@ -58,8 +68,8 @@ input[type="reset"] {
 }
 
 :focus-visible {
-  outline: 2px solid currentColor;
-  outline-offset: 2px;
+  outline: 2px solid var(--outline-focus);
+  outline-offset: 5px;
 }
 
 fieldset {
