@@ -11,45 +11,56 @@
     <link rel="stylesheet" href="./src/styles/style.css">
 
 <body>
-    <section class="calc__box" aria-labelledby="calcName">
-        <div class="calc__heading">
+    <main class="calc__box" role="application" aria-label="Calculator">
+        <section class="calc__heading" aria-labelledby="calcName">
             <h1 class="calc__name" id="calcName">calc</h1>
-            <form>
-                <fieldset class="calc__theme">
-                    <legend class="calc__theme-label">theme</legend>
-                    <input type="radio" name="theme" id="firstTheme">
-                    <label for="firstTheme">1</label>
-                    <input type="radio" name="theme" id="secondTheme">
-                    <label for="secondTheme">2</label>
-                    <input type="radio" name="theme" id="thirdTheme">
-                    <label for="thirdTheme">1</label>
-                </fieldset>
-            </form>
-        </div>
-        <div class="calc__display">
+            <fieldset class="calc__theme">
+                <legend class="calc__theme-label">theme</legend>
+                <input type="radio" name="theme" id="firstTheme">
+                <label for="firstTheme">1</label>
+                <input type="radio" name="theme" id="secondTheme">
+                <label for="secondTheme">2</label>
+                <input type="radio" name="theme" id="thirdTheme">
+                <label for="thirdTheme">1</label>
+            </fieldset>
+        </section>
+        <section class="calc__display" aria-label>
             <span class="calc__output">0</span>
-        </div>
-        <div class="calc__grid">
-            <button type="button" class="calc__btn calc__btn--num">7</button>
-            <button type="button" class="calc__btn calc__btn--num">8</button>
-            <button type="button" class="calc__btn calc__btn--num">9</button>
-            <button type="button" class="calc__btn calc__btn--action">DEL</button>
-            <button type="button" class="calc__btn calc__btn--num">4</button>
-            <button type="button" class="calc__btn calc__btn--num">5</button>
-            <button type="button" class="calc__btn calc__btn--num">6</button>
-            <button type="button" class="calc__btn calc__btn--operation">+</button>
-            <button type="button" class="calc__btn calc__btn--num">1</button>
-            <button type="button" class="calc__btn calc__btn--num">2</button>
-            <button type="button" class="calc__btn calc__btn--num">3</button>
-            <button type="button" class="calc__btn calc__btn--operation">-</button>
-            <button type="button" class="calc__btn calc__btn--operation">.</button>
-            <button type="button" class="calc__btn calc__btn--num">0</button>
-            <button type="button" class="calc__btn calc__btn--operation">/</button>
-            <button type="button" class="calc__btn calc__btn--operation">x</button>
-            <button type="button" class="calc__btn calc__btn--action">RESET</button>
-            <button type="button" class="calc__btn calc__btn--operation calc__btn--equal">=</button>
-        </div>
-    </section>
+        </section>
+
+        <output class="calc__display" id="output" aria-live="polite" aria-atomic="true">0</output>
+
+        <section class="calc__grid">
+            <div class="calc__row">
+                <button data-action="7" class="calc__btn calc__btn--digit">7</button>
+                <button data-action="8" class="calc__btn calc__btn--digit">8</button>
+                <button data-action="9" class="calc__btn calc__btn--digit">9</button>
+                <button data-action="delete" class="calc__btn calc__btn--funtion">DEL</button>
+            </div>
+            <div class="calc__row">
+                <button data-action="4" class="calc__btn calc__btn--digit">4</button>
+                <button data-action="5" class="calc__btn calc__btn--digit">5</button>
+                <button data-action="6" class="calc__btn calc__btn--digit">6</button>
+                <button data-action="add" class="calc__btn calc__btn--operator">+</button>
+            </div>
+            <div class="calc__row">
+                <button data-action="1" class="calc__btn calc__btn--digit">1</button>
+                <button data-action="2" class="calc__btn calc__btn--digit">2</button>
+                <button data-action="3" class="calc__btn calc__btn--digit">3</button>
+                <button data-action="subtract" class="calc__btn calc__btn--operator">-</button>
+            </div>
+            <div class="calc__row">
+                <button data-action="." class="calc__btn calc__btn--operator">.</button>
+                <button data-action="0" class="calc__btn calc__btn--digit">0</button>
+                <button data-action="divide" class="calc__btn calc__btn--operator">/</button>
+                <button data-action="multiply" class="calc__btn calc__btn--operator">x</button>
+            </div>
+            <div class="calc__row">
+                <button data-action="clear" class="calc__btn calc__btn--funtion">RESET</button>
+                <button data-action="calculate" class="calc__btn calc__btn--operator calc__btn--equal">=</button>
+            </div>
+        </section>
+    </main>
 
     <script type="module" src="./src/scripts/app.js"></script>
 </body>
