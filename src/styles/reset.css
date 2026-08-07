@@ -68,8 +68,8 @@ input[type="reset"] {
 }
 
 :focus-visible {
-  outline: 2px solid currentColor;
-  outline-offset: 2px;
+  outline: 2px solid var(--outline-focus);
+  outline-offset: 5px;
 }
 
 fieldset {

@@ -70,6 +70,8 @@ html[data-theme="dark"] {
 
   --text-primary: var(--color-navy-750);
   --text-secondary: var(--color-white);
+
+  --outline-focus: var(--color-white);
 }
 
 html[data-theme="light"] {
@@ -90,6 +92,8 @@ html[data-theme="light"] {
 
   --text-primary: var(--color-gray-900);
   --text-secondary: var(--color-white);
+
+  --outline-focus: var(--color-white);
 }
 
 html[data-theme="pale"] {
@@ -111,4 +115,6 @@ html[data-theme="pale"] {
   --text-primary: var(--color-yellow-300);
   --text-secondary: var(--color-white);
   --text-tertiary: var(--color-blue-950);
+
+  --outline-focus: var(--color-white);
 }
