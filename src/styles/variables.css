@@ -1,0 +1,109 @@
+:root {
+  --color-white: hsl(0, 100%, 100%);
+
+  --color-gray-100: hsl(0, 0%, 93%);
+  --color-gray-200: hsl(0, 0%, 90%);
+  --color-gray-300: hsl(0, 5%, 81%);
+  --color-gray-900: hsl(60, 10%, 19%);
+
+  --color-dawn-400: hsl(28, 16%, 65%);
+  --color-dawn-450: hsl(35, 11%, 61%);
+
+  --color-yellow-300: hsl(52, 100%, 62%);
+
+  --color-orange-700: hsl(25, 98%, 40%);
+  --color-orange-800: hsl(25, 99%, 27%);
+
+  --color-red-600: hsl(6, 63%, 50%);
+  --color-red-800: hsl(6, 70%, 34%);
+
+  --color-purple-400: hsl(285, 91%, 52%);
+  --color-purple-750: hsl(290, 70%, 36%);
+  --color-purple-800: hsl(281, 89%, 26%);
+  --color-purple-850: hsl(268, 47%, 21%);
+  --color-purple-900: hsl(268, 71%, 12%);
+  --color-purple-950: hsl(268, 75%, 9%);
+
+  --color-blue-500: hsl(185, 42%, 37%);
+  --color-blue-600: hsl(185, 58%, 25%);
+  --color-blue-950: hsl(198, 20%, 13%);
+
+  --color-cyan-400: hsl(177, 92%, 70%);
+  --color-cyan-500: hsl(176, 100%, 44%);
+
+  --color-navy-700: hsl(225, 21%, 49%);
+  --color-navy-750: hsl(221, 14%, 31%);
+  --color-navy-800: hsl(224, 28%, 35%);
+  --color-navy-850: hsl(222, 26%, 31%);
+  --color-navy-900: hsl(223, 31%, 20%);
+  --color-navy-950: hsl(224, 36%, 15%);
+
+  --font: "League Spartan", "Segoe UI", sans-serif;
+  --font-size-xsm: 0.5rem;
+  --font-size-sm: 1rem;
+  --font-size-base: 2rem;
+  --font-size-lg: 3rem;
+  --font-weight-base: 700;
+}
+
+:root,
+html[data-theme="dark"] {
+  --bg-surface: var(--color-navy-850);
+  --bg-keypad: var(--color-navy-900);
+  --bg-toggle: var(--color-navy-900);
+  --bg-display: var(--color-navy-950);
+
+  --bg-key-primary: var(--color-gray-200);
+  --shadow-key-primary: var(--color-dawn-400);
+
+  --bg-key-secondary: var(--color-navy-700);
+  --shadow-key-secondary: var(--color-navy-800);
+
+  --bg-key-tertiary: var(--color-red-600);
+  --shadow-key-tertiary: var(--color-red-800);
+  --color-toggle: var(--color-red-600);
+
+  --text-primary: var(--color-navy-750);
+  --text-secondary: var(--color-white);
+}
+
+html[data-theme="light"] {
+  --bg-surface: var(--color-gray-200);
+  --bg-keypad: var(--color-gray-300);
+  --bg-toggle: var(--color-gray-300);
+  --bg-display: var(--color-gray-100);
+
+  --bg-key-primary: var(--color-gray-200);
+  --shadow-key-primary: var(--color-dawn-450);
+
+  --bg-key-secondary: var(--color-blue-500);
+  --shadow-key-secondary: var(--color-blue-600);
+
+  --bg-key-tertiary: var(--color-orange-700);
+  --shadow-key-tertiary: var(--color-orange-800);
+  --color-toggle: var(--color-orange-700);
+
+  --text-primary: var(--color-gray-900);
+  --text-secondary: var(--color-white);
+}
+
+html[data-theme="pale"] {
+  --bg-surface: var(--color-purple-950);
+  --bg-keypad: var(--color-purple-900);
+  --bg-toggle: var(--color-purple-900);
+  --bg-display: var(--color-purple-900);
+
+  --bg-key-primary: var(--color-purple-850);
+  --shadow-key-primary: var(--color-purple-750);
+
+  --bg-key-secondary: var(--color-blue-800);
+  --shadow-key-secondary: var(--color-blue-400);
+
+  --bg-key-tertiary: var(--color-cyan-500);
+  --shadow-key-tertiary: var(--color-cyan-400);
+  --color-toggle: var(--color-cyan-500);
+
+  --text-primary: var(--color-yellow-300);
+  --text-secondary: var(--color-white);
+  --text-tertiary: var(--color-blue-950);
+}
