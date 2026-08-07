@@ -14,6 +14,7 @@
   --color-orange-700: hsl(25, 98%, 40%);
   --color-orange-800: hsl(25, 99%, 27%);
 
+  --color-red-400: hsl(6, 93%, 67%);
   --color-red-600: hsl(6, 63%, 50%);
   --color-red-800: hsl(6, 70%, 34%);
 
@@ -31,6 +32,7 @@
   --color-cyan-400: hsl(177, 92%, 70%);
   --color-cyan-500: hsl(176, 100%, 44%);
 
+  --color-navy-500: hsl(224, 51%, 76%);
   --color-navy-700: hsl(225, 21%, 49%);
   --color-navy-750: hsl(221, 14%, 31%);
   --color-navy-800: hsl(224, 28%, 35%);
@@ -54,12 +56,15 @@ html[data-theme="dark"] {
   --bg-display: var(--color-navy-950);
 
   --bg-key-primary: var(--color-gray-200);
+  --bg-key-primary-hover: var(--color-white);
   --shadow-key-primary: var(--color-dawn-400);
 
   --bg-key-secondary: var(--color-navy-700);
+  --bg-key-secondary-hover: var(--color-navy-500);
   --shadow-key-secondary: var(--color-navy-800);
 
   --bg-key-tertiary: var(--color-red-600);
+  --bg-key-tertiary-hover: var(--color-red-400);
   --shadow-key-tertiary: var(--color-red-800);
   --color-toggle: var(--color-red-600);
 
