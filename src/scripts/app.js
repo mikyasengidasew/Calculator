@@ -10,3 +10,45 @@ const operatorBtns = document.querySelectorAll(".calc__btn--operator");
 const resetBtn = document.querySelector(".calc__btn--reset");
 const deleteBtn = document.querySelector(".calc__btn--delete");
 const equalsBtn = document.querySelector(".calc__btn--equals");
+
+let strDigits = "";
+
+let displayAll = [];
+let digits = [];
+let operators = [];
+let joinOperators = "";
+let joinDigits = "";
+
+function clickDisplay() {
+  digitBtns.forEach((digitBtn) => {
+    digitBtn.addEventListener("click", () => {
+      digits.push(digitBtn.textContent);
+      makeString();
+    });
+  });
+
+  deleteBtn.addEventListener("click", () => {
+    deleteDisplay();
+  });
+
+  resetBtn.addEventListener("click", () => {
+    resetDisplay();
+  });
+}
+
+clickDisplay();
+
+function deleteDisplay() {
+  digits.pop();
+  makeString();
+}
+
+function resetDisplay() {
+  digits = [];
+  makeString();
+}
+
+function makeString() {
+  joinDigits = digits.join("");
+  display.textContent = joinDigits;
+}
