@@ -40,13 +40,14 @@ body {
 .calc__display {
   box-sizing: border-box;
   width: 100%;
+  min-height: 8.5rem;
   border-radius: 0.5rem;
   padding-inline: 1.5rem;
-  padding-block: 0.5rem;
   background: var(--bg-display);
   color: var(--text-secondary);
   text-align: end;
   font-size: var(--font-size-lg);
+  overflow-x: hidden;
 }
 
 .calc__grid {
